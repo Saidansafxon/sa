@@ -1,0 +1,41 @@
+.box1 {
+    display: flex;
+    background-color: white;
+    color: black;
+    box-sizing: border-box;
+    gap: 30px;
+    flex-direction: row;
+}
+
+.box2 {
+    display: flex;
+    gap: 30px;
+    margin-left: 500px;
+}
+
+.box3 {
+    display: flex;
+}
+
+.box4 {
+background: #458FF6;
+border-radius: 55px;
+width: 200px;
+height: 40px;
+text-align: center;
+}
+
+.sa {
+    display: flex; 
+    flex-direction: column;
+}
+
+.box6 {
+    background-color: #5A98F2;
+    color: white;
+width: 200pxpx;
+height: 200px;
+display: flex;
+text-align: center;
+
+}
